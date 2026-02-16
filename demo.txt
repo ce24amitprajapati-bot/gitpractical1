@@ -1,1 +1,2 @@
 This is my first gitpractical1
+Git is used for version control
